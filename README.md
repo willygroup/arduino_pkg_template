@@ -1,9 +1,9 @@
-# arduino_lib_template
+# arduino_pkg_template
 
 [![CI][ci-badge]][ci-url]
 [![License][license-badge]][license-url]
 
-A brief description of `LibraryTemplate` and its core purpose for Arduino and compatible microcontrollers.
+A brief description of `TemplateCore` and its core purpose for Arduino and compatible microcontrollers.
 
 ## Features
 
@@ -21,7 +21,7 @@ A brief description of `LibraryTemplate` and its core purpose for Arduino and co
 
 ### PlatformIO
 
-Add the library to your `platformio.ini` file under `lib_deps`:
+Add the dependency to your `platformio.ini` file under `lib_deps`:
 
 #### Directly from GitHub
 ```ini
@@ -29,8 +29,8 @@ Add the library to your `platformio.ini` file under `lib_deps`:
 platform = atmelavr
 board = uno
 framework = arduino
-lib_deps = 
-    https://github.com/willygroup/arduino_lib_template.git#v1.0.0
+lib_deps =
+    https://github.com/willygroup/arduino_pkg_template.git#v1.0.0
 ```
 
 #### Via PlatformIO Registry (if published)
@@ -40,15 +40,15 @@ platform = atmelavr
 board = uno
 framework = arduino
 lib_deps =
-    willygroup/LibraryTemplate@^1.0.0
+    willygroup/TemplateCore@^1.0.0
 ```
 
 ## Quick Start
 
 ```cpp
-#include <LibraryTemplate.h>
+#include <TemplateCore.h>
 
-LibraryTemplate sensor(A0);
+TemplateCore sensor(A0);
 
 void setup() {
     Serial.begin(115200);
@@ -64,7 +64,7 @@ void loop() {
 
 ## API Reference
 
-### `LibraryTemplate(uint8_t pin)`
+### `TemplateCore(uint8_t pin)`
 Constructs a new instance bound to the specified GPIO `pin`.
 
 ### `bool begin()`
@@ -100,9 +100,8 @@ A `Makefile` is provided to automate linting and multi-architecture builds local
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-[ci-badge]: https://github.com/willygroup/arduino_lib_template/actions/workflows/ci.yml/badge.svg
-[ci-url]: https://github.com/willygroup/arduino_lib_template/actions/workflows/ci.yml
+[ci-badge]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml/badge.svg
+[ci-url]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml
 [license-badge]: https://img.shields.io/badge/License-MIT-blue.svg
 [license-url]: LICENSE
-[releases-url]: https://github.com/willygroup/arduino_lib_template/releases
+[releases-url]: https://github.com/willygroup/arduino_pkg_template/releases

@@ -1,12 +1,12 @@
 /**
- * @file LibraryTemplate.h
- * @brief Main header file for the LibraryTemplate Arduino library.
+ * @file TemplateCore.h
+ * @brief Main header file for the TemplateCore Arduino library.
  * @version 1.0.0
  * @date 2026-12-28
  */
 
-#ifndef LIBRARY_TEMPLATE_H
-#define LIBRARY_TEMPLATE_H
+#ifndef TEMPLATE_CORE_H
+#define TEMPLATE_CORE_H
 
 #include <Arduino.h>
 
@@ -16,16 +16,16 @@
 constexpr uint32_t DEFAULT_TIMEOUT_MS = 1000;
 
 /**
- * @class LibraryTemplate
+ * @class TemplateCore
  * @brief Core class providing the primary functionality of the library.
  */
-class LibraryTemplate {
+class TemplateCore {
 public:
     /**
-     * @brief Construct a new LibraryTemplate object.
+     * @brief Construct a new TemplateCore object.
      * @param pin Target GPIO pin number.
      */
-    explicit LibraryTemplate(uint8_t pin);
+    explicit TemplateCore(uint8_t pin);
 
     /**
      * @brief Initialize hardware peripherals and internal state.
@@ -58,4 +58,4 @@ private:
     uint32_t _lastUpdateMs;
 };
 
-#endif // LIBRARY_TEMPLATE_H
+#endif // TEMPLATE_CORE_H

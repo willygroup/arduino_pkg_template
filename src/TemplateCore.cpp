@@ -1,20 +1,20 @@
 /**
- * @file LibraryTemplate.cpp
- * @brief Implementation file for the LibraryTemplate Arduino library.
+ * @file TemplateCore.cpp
+ * @brief Implementation file for the TemplateCore Arduino library.
  */
 
-#include "LibraryTemplate.h"
+#include "TemplateCore.h"
 
-LibraryTemplate::LibraryTemplate(uint8_t pin)
+TemplateCore::TemplateCore(uint8_t pin)
     : _pin(pin), _value(0), _lastUpdateMs(0) {}
 
-bool LibraryTemplate::begin() {
+bool TemplateCore::begin() {
     pinMode(_pin, INPUT);
     _lastUpdateMs = millis();
     return true;
 }
 
-void LibraryTemplate::update() {
+void TemplateCore::update() {
     uint32_t now = millis();
     if (now - _lastUpdateMs >= DEFAULT_TIMEOUT_MS) {
         _lastUpdateMs = now;
@@ -22,10 +22,10 @@ void LibraryTemplate::update() {
     }
 }
 
-int32_t LibraryTemplate::getValue() const {
+int32_t TemplateCore::getValue() const {
     return _value;
 }
 
-int32_t LibraryTemplate::legacyMethod() const {
+int32_t TemplateCore::legacyMethod() const {
     return getValue();
 }

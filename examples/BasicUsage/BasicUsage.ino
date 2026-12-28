@@ -1,13 +1,13 @@
 /**
  * @file BasicUsage.ino
- * @brief Basic example demonstrating how to initialize and read from LibraryTemplate.
+ * @brief Basic example demonstrating how to initialize and read from TemplateCore.
  */
 
-#include <LibraryTemplate.h>
+#include <TemplateCore.h>
 
 constexpr uint8_t SENSOR_PIN = A0;
 
-LibraryTemplate sensor(SENSOR_PIN);
+TemplateCore sensor(SENSOR_PIN);
 
 void setup() {
     Serial.begin(115200);
@@ -16,13 +16,13 @@ void setup() {
     }
 
     if (!sensor.begin()) {
-        Serial.println(F("Error: Failed to initialize LibraryTemplate."));
+        Serial.println(F("Error: Failed to initialize TemplateCore."));
         while (true) {
             delay(1000);
         }
     }
 
-    Serial.println(F("LibraryTemplate initialized successfully."));
+    Serial.println(F("TemplateCore initialized successfully."));
 }
 
 void loop() {
