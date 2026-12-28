@@ -100,6 +100,7 @@ A `Makefile` is provided to automate linting and multi-architecture builds local
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
 [ci-badge]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml/badge.svg
 [ci-url]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml
 [license-badge]: https://img.shields.io/badge/License-MIT-blue.svg
