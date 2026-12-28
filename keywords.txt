@@ -1,0 +1,6 @@
+LibraryTemplate	KEYWORD1
+begin	KEYWORD2
+update	KEYWORD2
+getValue	KEYWORD2
+legacyMethod	KEYWORD2
+DEFAULT_TIMEOUT_MS	LITERAL1

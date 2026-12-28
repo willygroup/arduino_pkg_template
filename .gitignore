@@ -1,0 +1,41 @@
+# Local CLI & Linter binaries
+/bin/
+/.arduino15/
+
+# Build artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.sym
+*.map
+*.o
+*.d
+*.a
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*~
+*.swp
+*.swo
+
+# Operating Systems
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
