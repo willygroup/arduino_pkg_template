@@ -10,6 +10,20 @@ A brief description of `TemplateCore` and its core purpose for Arduino and compa
 - Compatible with all Arduino architectures (`architectures=*`)
 - Non-blocking update architecture
 - Clean, documented C++ API
+- Interactive initialization script (`init_library.sh`) for rapid scaffolding  # 
+
+## Using This Template
+
+1. Click **Use this template** > **Create a new repository** on GitHub.
+2. Clone your newly created repository locally:
+   ```bash
+   git clone git@github.com:your-username/your_new_repo.git
+   cd your_new_repo
+   ```
+3. Run the interactive initializer to rename classes, source files, include guards, and metadata (the script automatically removes itself once completed):
+   ```bash
+   ./init_library.sh
+   ```
 
 ## Installation
 
@@ -99,7 +113,9 @@ A `Makefile` is provided to automate linting and multi-architecture builds local
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License. See the [LICENSE][license-url] file for details.
+
+
 
 [ci-badge]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml/badge.svg
 [ci-url]: https://github.com/willygroup/arduino_pkg_template/actions/workflows/ci.yml
